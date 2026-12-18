@@ -1,0 +1,26 @@
+#st-lab-director-note {
+  font: inherit;
+  min-height: 32px;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+#st-lab-director-note[data-active="true"] {
+  border-color: #efc978 !important;
+  box-shadow: inset 0 0 0 1px #efc978;
+}
+#st-lab-director-note-dialog {
+  box-sizing: border-box;
+  width: min(94vw, 38rem);
+  max-height: 85dvh;
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid var(--SmartThemeBorderColor, #777);
+  border-radius: 12px;
+  background: #202128;
+  color: var(--SmartThemeBodyColor, #eee);
+}
+#st-lab-director-note-dialog::backdrop { background: #0009; }
+#st-lab-director-note-dialog label { display:block; font-weight:bold; }
+#st-lab-director-note-dialog textarea { box-sizing:border-box; width:100%; min-width:0; resize:vertical; font-size:16px; }
+#st-lab-director-note-dialog .note-actions { display:flex; gap:.5rem; flex-wrap:wrap; justify-content:flex-end; }
+#st-lab-director-note-dialog .note-actions button { min-height:44px; min-width:44px; }
